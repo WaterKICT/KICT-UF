@@ -1,0 +1,64 @@
+# KICT-UF Software License and Distribution Policy
+
+KICT-UF and KICT-UF Lite are urban flood simulation and prediction software developed by the Korea Institute of Civil Engineering and Building Technology (KICT).
+
+To promote research and technological advancement in urban flood management, the software is made available free of charge exclusively to authorized users who have agreed to the End User License Agreement (EULA).
+
+### 1. License Grant
+
+- Authorized users are granted a non-exclusive, non-transferable, royalty-free license to use the software.
+- The license does not constitute a transfer of copyright, ownership, or intellectual property rights.
+- Use of the software is subject to the terms and conditions of the End User License Agreement (EULA).
+
+### 2. Restrictions
+
+Without prior written authorization from KICT, users are prohibited from:
+
+- Transferring, sharing, distributing, or redistributing the software to third parties;
+- Unauthorized copying, modification, alteration, or sale of the software;
+- Unauthorized reverse engineering, decompilation, or source code extraction;
+- Removing or modifying software names, copyright notices, or ownership information;
+- Unauthorized development of derivative software based on the software;
+- Misappropriating the software or associated research and development成果.
+
+These restrictions do not supersede rights granted under applicable laws or third-party open-source licenses.
+
+### 3. Intellectual Property and Confidentiality
+
+All intellectual property rights in the proprietary software components owned by KICT remain with KICT.
+
+Users shall maintain the confidentiality of non-public technical information provided in connection with the software. Confidentiality obligations shall survive termination of the license until such information lawfully enters the public domain.
+
+### 4. Research and Simulation Results
+
+Simulation results generated using the software may be used for research, education, academic publications, technical reports, and professional applications within the permitted scope of the license.
+
+Users are requested to acknowledge the software and its developer, KICT, when presenting or publishing simulation results.
+
+### 5. Application and Distribution
+
+The software is distributed individually through the following procedure:
+
+1. Submission of a software access request
+2. Submission of the signed End User License and Non-Disclosure Agreement
+3. Administrative review and approval
+4. Individual distribution of executable files
+5. Access to the authorized user community
+
+### 6. Disclaimer
+
+The software is provided **AS IS**, without warranties regarding accuracy, completeness, or fitness for a particular purpose.
+
+Users are responsible for independently validating simulation results before applying them to engineering design, flood management, or operational decision-making.
+
+KICT's liability is subject to applicable laws and the terms of the EULA.
+
+---
+
+**Copyright © 2026 Korea Institute of Civil Engineering and Building Technology (KICT).**
+
+**All Rights Reserved for Proprietary Components.**
+
+**Free-to-Use Proprietary Software under EULA**
+
+The proprietary software is not open-source software. Free use is permitted exclusively for authorized users. Third-party open-source components remain subject to their respective licenses.
